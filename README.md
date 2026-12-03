@@ -59,7 +59,8 @@ Most client work is proprietary or under NDA. Typical deliverables include:
 Contributing security hardening and reliability fixes to the server tools I run in production:
 
 - [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): security hardening, server infrastructure and core reliability
-- [hestiacp-useful-tools](https://github.com/josuetrindade/hestiacp-useful-tools): server hardening, security auditing and backup automation
+- [hestiacp-mcp](https://github.com/webxtekstudio/hestiacp-mcp): fail-closed TypeScript MCP server for HestiaCP and Linux host administration
+- [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): server hardening, 70-check security auditing and backup automation for HestiaCP
 
 ## Stack
 
