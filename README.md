@@ -1,77 +1,42 @@
 # Josué Trindade
 
-Web developer and co-founder of [Webxtek Studio](https://webxtek.com). Building websites,
-web apps, AI systems and the servers they run on since 2012. Based in Nazaré, Leiria, Portugal.
+Software engineer and co-founder of [Webxtek Studio](https://webxtek.com). Designing and operating web platforms, custom AI systems, and the Linux/cloud infrastructure behind them since 2012. Based in Nazaré, Leiria, Portugal.
 
-## What I do
+## Verifiable code & open source
 
-**Websites and frontend**
-HTML, CSS, JavaScript, TypeScript, Astro, Next.js, React, PHP. Accessible (WCAG/ARIA),
-multilingual, fast, and built for technical SEO.
+Most commercial work over the last 14 years lives in private client repositories under NDA. Public code, security hardening, and production writing available for direct inspection:
 
-**Web apps, SaaS and AI systems**
-Multi-tenant SaaS, APIs, operational dashboards, PWAs, offline-capable apps, RAG
-knowledge bases and omnichannel AI agents. PostgreSQL, Prisma, MariaDB, SQLite, Redis.
-
-**Servers and infrastructure**
-Linux (Debian/Ubuntu), Nginx, Apache, Docker, Docker Swarm, Cloudflare. Server
-hardening, firewalls, security auditing, monitoring and encrypted off-site backups.
-
-**Payments and e-commerce**
-Payment gateways, invoicing, KYC flows, custom checkouts and online stores at any scale.
-
-## Work
-
-Most client work is proprietary or under NDA. Typical deliverables include:
-
-**Websites**
-- Corporate websites, landing pages and multilingual platforms
-- Municipal and public-sector portals in Portugal (WCAG 2.2 AA and GDPR compliant)
-- Booking portals, loyalty systems and customer platforms
-- Performance rescues and rebuilds of slow, high-traffic websites
-- Online stores, headless storefronts and multi-vendor marketplaces at any scale
-
-**AI systems and automation**
-- Centralized company AI knowledge and omnichannel support platforms (web, WhatsApp, email and voice)
-- Multi-tenant AI chatbot SaaS with live operator handoff and usage billing
-- Autonomous monitoring, alerting and server incident-response platforms
-- Automated multilingual content and publishing pipelines
-
-**SaaS, custom software and integrations**
-- Athletic coaching and telemetry SaaS with offline sync and AI training plans
-- Real-time operational dashboards, admin portals and mobile-first PWAs
-- ERP, CRM, booking and accounting integrations for enterprise workflows
-- Interactive vehicle configurators for the automotive sector
-
-**Finance, payments and regulated platforms**
-- Banking credit simulators and insurance quote calculators
-- UI/UX engineering for digital banking platforms
-- Payment gateways, crypto checkouts and KYC flows for high-traffic regulated platforms
-
-**Web3**
-- dApps, wallet integrations and smart contract interfaces on Ethereum and Solana
-- Real-world asset (RWA) tokenization platforms for real estate and financial assets
-- NFT platforms, token-gated communities and token launch infrastructure
-- DeFi dashboards and on-chain analytics
-
-## Open source
-
-Contributing security hardening and reliability fixes to the server tools I run in production:
-
-- [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): security hardening, server infrastructure and core reliability
+- [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): merged upstream pull requests covering security hardening, server infrastructure, and core reliability
 - [hestiacp-mcp](https://github.com/webxtekstudio/hestiacp-mcp): fail-closed TypeScript MCP server for HestiaCP and Linux host administration
-- [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): server hardening, 70-check security auditing and backup automation for HestiaCP
+- [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): server hardening, 70-check security auditing, and automated backup tooling for HestiaCP
+- [X078](https://x078.com): production multilingual Astro platform (3,200+ static pages, automated Cloudflare Worker security checks, WCAG 2.2 AA, and technical writing on web architecture, AI engineering, and Linux security)
+
+## Core focus
+
+**Web architecture & SaaS engineering**
+TypeScript, Astro, Next.js, React, Node.js, PostgreSQL. Accessible (WCAG 2.2 AA), multilingual platforms, headless storefronts, and multi-tenant web applications engineered to scale cleanly from launch to high-concurrency load.
+
+**Production AI systems (custom code)**
+Retrieval-augmented knowledge bases (RAG with PostgreSQL `pgvector`/Qdrant and RBAC), intelligent document processing (IDP/OCR), Model Context Protocol (MCP) connectors for CRM/ERP workflows, real-time voice (VoIP/WebRTC), and GDPR / EU AI Act controls.
+
+**Linux infrastructure, cloud & security**
+Debian/Ubuntu, Nginx, Apache, Docker, Kubernetes, Cloudflare Workers, and cloud-agnostic deployments across EU clusters, AWS, Google Cloud, Azure, or dedicated client VPCs. Hardening, firewalls, security auditing, monitoring, and encrypted off-site backups.
+
+## Selected studio track record (NDA)
+
+Delivered through [Webxtek Studio](https://webxtek.com) across private and public-sector engagements:
+
+- High-traffic corporate platforms, headless e-commerce, and WCAG 2.2 AA Portuguese public-sector portals
+- Custom SaaS products, real-time operational dashboards, offline-capable PWAs, and ERP/CRM integrations
+- Private enterprise AI systems, workflow orchestration, and automated monitoring/incident tooling
+- Payment gateways, regulated fintech/KYC flows, and specialized Web3 interfaces when required by client scope
 
 ## Stack
 
-HTML, CSS, JavaScript, TypeScript, PHP, Python, Bash, SQL, Solidity
-Astro, Next.js, React, Node.js, WebRTC
-PostgreSQL, MariaDB, SQLite, Redis
-Linux, Docker, Nginx, Apache, Cloudflare
-
-## Writing
-
-Technical articles on web architecture, AI engineering and Linux security at [X078](https://x078.com).
+TypeScript, JavaScript, Python, PHP, SQL, Bash, HTML, CSS
+Astro, Next.js, React, Node.js, WebRTC, MCP
+PostgreSQL (`pgvector`), MariaDB, SQLite, Redis
+Linux, Docker, Kubernetes, Nginx, Cloudflare Workers, AWS, Google Cloud, Azure
 
 ## Contact
 
