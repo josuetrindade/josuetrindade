@@ -29,15 +29,12 @@ Delivered through [Webxtek Studio](https://webxtek.com) across private and publi
 - **Data:** PostgreSQL (`pgvector`), MariaDB, SQLite, Redis
 - **Infrastructure:** Linux, Docker, Kubernetes, Nginx, Cloudflare Workers, AWS, Google Cloud, Azure
 
-## Open source & public work
+## Open source
 
-Most commercial work over the last 14 years lives in private client repositories under NDA. Public code, security hardening, and production writing available for direct inspection:
-
-- [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): merged upstream pull requests covering security hardening, server infrastructure, and core reliability
-- [CapRover](https://github.com/caprover/caprover/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): merged upstream pull requests covering container deployment reliability, authentication hardening, and Certbot automation
+- [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): upstream contributions covering security hardening, server infrastructure, and core reliability
+- [CapRover](https://github.com/caprover/caprover/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): upstream contributions covering self-hosted PaaS security, automation, and reliability
 - [hestiacp-mcp](https://github.com/webxtekstudio/hestiacp-mcp): fail-closed TypeScript MCP server for HestiaCP and Linux host administration
 - [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): server hardening, 70-check security auditing, and automated backup tooling for HestiaCP
-- [X078](https://x078.com): production multilingual Astro platform (3,200+ static pages, automated Cloudflare Worker security checks, WCAG 2.2 AA, and technical writing on web architecture, AI engineering, and Linux security)
 
 ## Contact
 
